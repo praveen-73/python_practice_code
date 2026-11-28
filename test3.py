@@ -1,27 +1,36 @@
+# import json
+
+# value = 'Python is the is the programming language'
+
+# words = value.split()
+# dubli = []
+# result = {}
+
+# for i in words:
+#     if i not in dubli:
+#         coun = 0
+
+#         for j in words:
+#             if i == j:
+#                 coun += 1
+
+#         dubli.append(i)
+#         result[i] = coun
+
+# print(json.dumps(result, indent=4))
 
 
-Input = ["eat", "tea", "tan", "ate", "nat", "bat", "tab", "cab"]
+values = ['Python', 'Java', 'Apple', 'Django', 'C++']
 
-string = []
-visited = []
+for i in range(len(values)):
+    for j in range(i+1, len(values)):
+        if values[i]>values[j]:
+            emp=values[i]
+            values[i]=values[j]
+            values[j]=emp
+print(values)
 
-for i in Input:
-    if i not in visited:
-        temp = []
-        for j in Input:
-            if len(i) == len(j):
-                count = 0
 
-                for a in i:
-                    for b in j:
-                        if a == b:
-                            count += 1
-                            break
+    
 
-                if count == len(i):
-                    temp.append(j)
-                    visited.append(j)
-
-        string.append(temp)
-
-print(string)
+    
